@@ -1,8 +1,8 @@
 class Swiftlings < Formula
   desc "Small exercises to get you used to reading and writing Swift code"
   homepage "https://github.com/tornikegomareli/swiftlings"
-  url "https://github.com/tornikegomareli/swiftlings/archive/refs/tags/v0.1.2.tar.gz"
-  sha256 "485cf134492a75b73e63b96a0b334779c82d469747db06562ed02da8d0bd0bf6"
+  url "https://github.com/tornikegomareli/swiftlings/archive/refs/tags/v0.1.4.tar.gz"
+  sha256 "86b6ac816519c4e9493ebf0f1b431cb2fd6633546ef7f17abb4c101706960139"
   license "MIT"
   head "https://github.com/tornikegomareli/swiftlings.git", branch: "main"
 
